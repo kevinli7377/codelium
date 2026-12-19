@@ -1,0 +1,105 @@
+.modal-overlay {
+    z-index: 1;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-content {
+    gap: 20px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    max-width: 500px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .modal-header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .loading-container{
+      .spinner{
+        margin-bottom: 20px;
+      }
+    }
+
+    .feedback-container p{
+      text-align: center;
+    }
+
+    .prompt-input {
+        height: 100px;
+        margin-bottom: 20px;
+        padding: 10px;
+        font-size: 14px;
+        border: 1px solid rgb(207, 207, 207);
+        border-radius: 10px;
+        resize: none;
+    }
+      
+      .modal-actions {
+        display: flex;
+        justify-content: space-between;
+
+        .generate-btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          }
+        
+        .generate-default-btn{
+          cursor: pointer;
+          border: none;
+          text-decoration: underline;
+        }
+
+        .generate-btn{
+            background-color: white;
+            color: bblakc;
+            border: 0.5px solid lightgray;
+        }
+
+        .generate-default-btn{
+            background-color: white;
+            color: rgb(59, 59, 59);
+        }
+          
+          .generate-btn:hover {
+            background-color: rgb(236, 236, 236);
+    
+         }
+      }
+      
+      .close-btn{
+        height: 35px;
+        width: 35px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        // padding: 5px;
+        border: none;
+        border-radius: 5px;
+        background-color: white;
+        cursor: pointer;
+
+        .close-svg {
+            stroke: #000;
+            stroke-width: 2px;
+            width: 12.5px;
+            height: 12.5px;
+          }
+        
+      }
+
+  }

@@ -1,0 +1,29 @@
+.hero-container{
+    padding-top:10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    background-color: orange;
+
+    
+
+    .logo-container{
+        padding: 20px;
+        padding-left: 30px;
+
+        .logo svg{
+            rect{
+                fill:white;
+            }
+            path{
+                color: whit
+            }
+        }
+    }
+
+    .links-container{
+        margin-right: 20px;
+    }
+
+}

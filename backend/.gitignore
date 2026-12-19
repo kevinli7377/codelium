@@ -1,0 +1,22 @@
+# Ignore Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment
+venv/
+
+# Ignore secrets
+openai_secrets.py
+
+# Ignore uploaded files
+Upload/
+
+# Ignore environment files
+.env
+*.env
+
+# Ignore temporary files
+*.log
+*.tmp

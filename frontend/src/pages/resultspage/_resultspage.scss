@@ -1,0 +1,31 @@
+.resultspage{
+    margin: 20px;
+    margin-top: 40px;
+    margin-left: 10%;
+    margin-right: 10%;
+
+    margin-bottom: 40px;
+
+    height: 100%;
+    flex-direction: column;
+
+    .visualization-container {
+        width: 50vw;
+        height: 100%;
+    }
+
+    .detail-card{
+        width: 50vw;
+        // height: 600px;
+        overflow-y:auto;
+    }
+
+    .visualization-detail-container{
+        // height: 60vh;
+        margin-top: 20px;
+        display: flex;
+        gap: 20px;
+        flex-grow: 1;
+        align-items: stretch;
+    }
+}

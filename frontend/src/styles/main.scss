@@ -1,0 +1,158 @@
+body{
+    margin:0px;
+}
+
+body.no-scroll{
+    overflow: hidden;
+}
+
+:root {
+  font-family: Futura, Trebuchet MS, Arial, sans-serif;
+}
+
+
+    .subtext{
+        font-size: 12px;
+        color: gray;
+    }
+
+    .footertext{
+        font-size: 14px;
+        color:gray;
+    }
+
+    h1 {
+        font-weight: 600;
+        font-size: 48px;
+        color: #101720;
+      }
+
+    h2{
+        font-weight: 500;
+        color: #2a3b52;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    h3{
+        font-weight: 100;
+        color: rgb(73, 73, 73);
+    }
+
+    h4 {
+        font-size: 16px;
+        font-weight: 100;
+        color:rgb(110, 110, 110);
+        margin:0px;
+    }
+
+    button{
+      font-family: Futura,Trebuchet MS,Arial,sans-serif; 
+      // font-weight: lighter;
+      // color: rgb(98, 98, 98);
+      // color: gray;
+        &:hover{
+            background-color: rgb(250,250,250);
+        }
+    }
+
+    /* Minimalist Scrollbar Styling */
+    ::-webkit-scrollbar {
+    width: 4px;
+    height: 2px;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.25);
+    border-radius: 5px;
+    // background-clip: content-box;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  
+  ::-webkit-scrollbar-track {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+
+    .nav-link, p, ul, i, button{
+        color: #798593;
+        
+    }
+
+    .nav-link, p{
+        line-height: 1.5;
+    }
+
+    .nav-link{
+        text-decoration: none;
+    }
+
+    .nav-link:hover {
+        text-decoration: underline; /* Underline on hover if desired */
+    }
+
+    // --------Loading styling----------
+    .loading-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .spinner {
+        border: 4px solid rgba(0, 0, 0, 0.1);
+        border-left-color: orange;
+        border-radius: 50%;
+        width: 40px;
+        height: 40px;
+        animation: spin 1s linear infinite;
+      }
+      
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      
+      .loading-container p {
+        margin-top: 10px;
+        font-size: 16px;
+        color: #333;
+      }
+
+      /* Animations */
+    @keyframes fade-in {
+        0% { opactiy: 0;}
+        100% { opacity: 1;}
+    }
+    
+    .fade-in{
+        animation: fadeIn 2s;
+    }
+
+
+  
+
+@import '../components/upload/upload';
+@import '../pages/homepage/homepage';
+@import '../pages/aboutpage/aboutpage';
+
+@import '../components/summary/summary';
+@import '../components/visualizationWindow/visualizationWindow';
+@import '../pages/resultspage/resultspage';
+@import '../components/detailView/detailView';
+@import '../components/detailCard/detailCard';
+@import '../components/guidedSteps/guidedStep';
+@import '../components/guidedSteps/stepsList/stepsList';
+@import '../components/guidedSteps/customizeButton/customizeButton';
+@import '../components/guidedSteps/customizeWindow/customizeWindow';
+@import '../components/hero/hero';
+@import '../components/detailCard/dropdownSection/dropdownSection';
+@import '../components/footer/footer';
+@import '../components/functionChainWindow/functionChainWindow';
+@import '../components/functionChainWindow/functionChainDiagram/functionChainDiagram';
+@import '../components/upload/sampleUploadButton/sampleUploadButton';
